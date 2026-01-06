@@ -1,4 +1,4 @@
-# What-I-Learned-from-Analyzing-Real-Bugs-
+# What-I-Learned-from-Analyzing-Real-Bugs
 
 🐞 What I Learned from Analyzing Real Bugs (and How It Made Me a Better QA)
 
